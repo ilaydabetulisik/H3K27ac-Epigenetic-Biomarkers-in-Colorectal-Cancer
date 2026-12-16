@@ -1,0 +1,45 @@
+samplesheet: assets/samplesheet.csv
+outdir: results
+
+blacklist_bed: /path/to/reference_project/annotations/hg38-blacklist.v2.bed
+run_trimming: true
+fastp_min_length: 30
+mapq: 30
+remove_flags: 1804
+
+peak_mode: narrow
+macs_pvalue: 1e-15
+macs_format: BAMPE
+macs_broad_cutoff: 0.1
+
+bw_normalize: CPM
+bw_bin_size: 10
+bw_extend_reads: true
+bw_extend_length: null
+
+run_frip: true
+
+limma_fdr: 0.05
+limma_lfc: 1.0
+run_diffbind: true
+diffbind_fdr: 0.05
+diffbind_lfc: 1.0
+diffbind_summits: false
+
+singularity_cache_dir: /path/to/cluster_home/singularity_cache
+bowtie2_index: /path/to/reference_project/data/genome/hg38/hg38
+step: all
+
+bowtie2_preset: "--very-sensitive"
+
+bowtie2_pairing_mode: "standard"
+
+bowtie2_extra_opts: ""
+effective_genome_size: 2913022398
+macs_genome_size: hs
+
+consensus_min_support: 3
+consensus_min_fraction: 0.10
+consensus_min_fraction_h3k27ac: 0.15
+consensus_min_fraction_h3k4me3: 0.20
+# Set consensus_dir only when reusing consensus BEDs from a different run.

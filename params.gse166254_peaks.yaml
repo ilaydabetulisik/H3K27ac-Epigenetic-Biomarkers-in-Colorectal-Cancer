@@ -1,0 +1,25 @@
+# Call H3K27ac peaks in GSE166254 with matched input controls.
+
+samplesheet: assets/samplesheet.csv
+outdir: results
+step: macs3
+
+genome: hg38
+bowtie2_index: /path/to/reference_project/data/genome/hg38/hg38
+blacklist_bed: /path/to/reference_project/annotations/hg38-blacklist.v2.bed
+
+singularity_cache_dir: /path/to/cluster_home/singularity_cache
+
+run_trimming: true
+fastp_min_length: 30
+
+bowtie2_preset: "--very-sensitive"
+bowtie2_pairing_mode: "standard"
+bowtie2_extra_opts: ""
+
+mapq: 30
+remove_flags: 1804
+
+macs_genome_size: hs
+macs_pvalue: 1.0e-10
+macs_format: BAM

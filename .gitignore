@@ -1,0 +1,77 @@
+# Local configuration and real sample metadata
+*.local.config
+*.local.yaml
+.env
+.env.*
+assets/*
+# Runtime state and reports
+.nextflow*
+work/
+/results*/
+logs/
+*.log
+.nextflow.pid
+# Data and reference/container files
+data/
+reference*/
+containers/
+*.fastq*
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.cram
+*.crai
+*.sam
+*.bw
+*.bigWig
+*.npz
+*.sif
+*.fa
+*.fa.gz
+*.fasta*
+*.bt2*
+*.tar*
+*.zip
+# Local editor and language state
+.DS_Store
+.Rhistory
+.Rapp.history
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.venv/
+*.swp
+*.bak
+
+# Analysis inputs and generated outputs
+metadata/
+outputs/
+thesis_figures/
+external/
+*.out
+*.err
+*.rds
+*.RDS
+*.xlsx
+*.xls
+*.pdf
+*.png
+*.jpg
+*.jpeg
+# Local inputs and analysis products
+*.csv
+*.tsv
+*.tsv.gz
+*.csv.gz
+*.bed
+*.RData
+*.gz
+*.parquet
+*.npy
+*.pkl
+*.pt
+*.ckpt
+*.hdf5
+results/
